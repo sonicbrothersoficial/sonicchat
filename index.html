@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sonic Chat Overlay</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(ellipse at top left, #001F3F, #000);
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+    #chat-container {
+      width: 100%;
+      height: 100vh;
+      box-sizing: border-box;
+      border: 5px solid gold;
+      border-radius: 15px;
+      padding: 10px;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="chat-container">
+    <iframe src="https://streamlabs.com/widgets/chat-box/v1/AB7CE56C150038DB55398B94BE00F9824A8615E9FEF50738D0AB861A8CE7960898114E49DEA3C65C1F57A103AF4461CF2927B7F07E15E591188CBF5836513E5BA5AB96F7CF5304301FA82509F1521F7E3A8F7B2B6A091DB9F544FAB14CDF3A91D415785B577F3628BE5032AC6EC118DDBF353FCCD2D0EDFA4B5FB4F225"></iframe>
+  </div>
+</body>
+</html>
